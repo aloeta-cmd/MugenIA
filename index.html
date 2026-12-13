@@ -71,6 +71,7 @@ code{font-size:14px;background:#241733;border-radius:5px;padding:0 4px;overflow-
 .cp{display:flex;justify-content:flex-end;margin-bottom:8px}
 .ch small{color:var(--dim);font-size:13px}
 footer{color:var(--dim);font-size:14px;text-align:center;padding-bottom:28px}
+#ver{display:block;margin-top:8px;font-size:11px;opacity:.55;font-family:ui-monospace,monospace}
 @media(max-width:860px){.panel{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:520px){.ros{grid-template-columns:minmax(0,1fr)}th,td{padding:6px 4px;font-size:14px}}
 </style>
@@ -151,7 +152,7 @@ footer{color:var(--dim);font-size:14px;text-align:center;padding-bottom:28px}
 <li>Usa solo sprites con licencia que lo permita (CC0, CC-BY con crédito, comprados o tuyos).</li>
 </ul></details></section>
 </div></div>
-<footer>Personajes de mitos, leyendas y novelas de dominio público con diseños originales; escenarios y sonidos generados por código en pixel-art. Los personajes de hojas de sprites llevan su licencia y crédito en su ficha.</footer>
+<footer>Personajes de mitos, leyendas y novelas de dominio público con diseños originales; escenarios y sonidos generados por código en pixel-art. Los personajes de hojas de sprites llevan su licencia y crédito en su ficha.<span id="ver"></span></footer>
 
 <script>window.SPRITE_PACKS=window.SPRITE_PACKS||[];window.registerFighter=P=>window.SPRITE_PACKS.push(P);</script>
 <script src="sprites/packs.js"></script>
@@ -254,6 +255,8 @@ grab:{s:5,a:4,r:30,throw:1,cmd:1,pose:'punch'},
 X:{s:8,a:10,r:30,dmg:300,x0:20,x1:360,yB:0,yT:180,h:'mid',hs:40,bs:24,kb:14,kd:1,pose:'super',ext:300,maw:1}
 };
 
+/* versión: el despliegue reemplaza el marcador; en local queda 'dev' */
+const APP_VERSION=(v=>/^__APP_/.test(v)?'dev':v)('__APP_VERSION__');
 /* ---------- audio: mezcla, efectos y música original por pasos ---------- */
 let AC=null,NB=null,BUS=null;const SND={mus:true,sfx:true,voz:true};
 try{const o=JSON.parse(localStorage.getItem('cdl_snd')||'{}');Object.assign(SND,o)}catch(e){}
@@ -1290,7 +1293,7 @@ if(G.scr==='end')drawEnd();
 if(G.scr==='champ')drawChamp();
 return}
 drawWeather();ctx.restore();
-if(G.scr==='title'){overlay(.25);CH.slice(0,5).forEach((c,i,A)=>{const x=Math.round(LW*(i+1)/(A.length+1)),f=i<A.length/2?1:-1;shadow(x,0);blit(sprite('t'+i,c,idlePose(G.T,i,c),G.T+i*25,K*.92,f,false,4,'i'),x,GYS)});
+if(G.scr==='title'){overlay(.25);ctx.save();ctx.globalAlpha=.5;ctx.font='6px monospace';ctx.textAlign='right';ctx.textBaseline='top';ctx.fillStyle='#cdbfe0';ctx.fillText(APP_VERSION,LW-3,2);ctx.restore();CH.slice(0,5).forEach((c,i,A)=>{const x=Math.round(LW*(i+1)/(A.length+1)),f=i<A.length/2?1:-1;shadow(x,0);blit(sprite('t'+i,c,idlePose(G.T,i,c),G.T+i*25,K*.92,f,false,4,'i'),x,GYS)});
 ctx.fillStyle='rgba(5,2,10,.6)';ctx.fillRect(0,14,LW,62);tx('CHOQUE DE',LW/2,18,24,grad(18,24,'#ffffff','#ffcf3a'));tx('LEYENDAS',LW/2,46,24,grad(46,24,'#ffd27a','#ff6a2a'));
 ['ARCADE  EQUIPOS 3 VS 3','VERSUS  2 JUGADORES','< CPU: '+DIFF[G.diff].n+' >'].forEach((s,i)=>{const sel=G.menu===i;ctx.fillStyle=sel?'#6b2fc0':'rgba(10,5,16,.8)';ctx.fillRect(LW/2-96,84+i*18,192,14);if(sel){ctx.fillStyle='#b67bff';ctx.fillRect(LW/2-96,84+i*18,192,1)}tx(s,LW/2,87+i*18,8,sel?'#fff':'#9d8fb3')});
 if(G.T%60<40)tx('W/S ELIGE   F O ENTER EMPIEZA',LW/2,LH-12,8,'#ffcf4a')}
@@ -1322,6 +1325,7 @@ tc.querySelectorAll('b').forEach(el=>{const b=el.dataset.b,on=e=>{au();e.prevent
 el.addEventListener('pointerdown',on);el.addEventListener('pointerup',off);el.addEventListener('pointercancel',off);el.addEventListener('pointerleave',off)});
 cv.addEventListener('pointerdown',()=>{au();if(G.scr==='title'||G.scr==='vs'||((G.scr==='end'||G.scr==='champ')&&G.endT>40)){keys.Enter=true;setTimeout(()=>{keys.Enter=false},80)}});
 document.getElementById('bPause').addEventListener('click',()=>{au();togglePause()});
+document.getElementById('ver').textContent='Versión '+APP_VERSION;
 for(const[id,k]of[['bMus','mus'],['bSfx','sfx'],['bVoz','voz']]){const b=document.getElementById(id);b.setAttribute('aria-pressed',SND[k]?'true':'false');b.addEventListener('click',()=>{au();setSnd(k,!SND[k]);b.setAttribute('aria-pressed',SND[k]?'true':'false')})}
 addEventListener('keydown',e=>{if(e.code==='KeyM'&&!e.repeat){au();setSnd('mus',!SND.mus);document.getElementById('bMus').setAttribute('aria-pressed',SND.mus?'true':'false')}});
 const bScan=document.getElementById('bScan'),scan=document.getElementById('scan');
