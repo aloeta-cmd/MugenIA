@@ -41,7 +41,8 @@ jobs:
           FECHA: ${{ steps.ver.outputs.fecha }}
         run: |
           mkdir -p _site
-          cp index.html _site/
+          cp index.html manifest.webmanifest sw.js _site/
+          cp -r icons _site/
           [ -d sprites ] && cp -r sprites _site/
           python3 - <<'PY'
           import json, os
@@ -50,6 +51,10 @@ jobs:
           assert "__APP_VERSION__" in s, "falta el marcador __APP_VERSION__"
           s = s.replace("__APP_VERSION__", os.environ["LABEL"])
           open(p, "w", encoding="utf-8").write(s)
+          w = "_site/sw.js"
+          t = open(w, encoding="utf-8").read()
+          assert "__APP_VERSION__" in t, "falta el marcador en sw.js"
+          open(w, "w", encoding="utf-8").write(t.replace("__APP_VERSION__", os.environ["LABEL"]))
           json.dump({"version": os.environ["VERSION"], "commit": os.environ["COMMIT"], "fecha": os.environ["FECHA"]},
                     open("_site/version.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
           PY
