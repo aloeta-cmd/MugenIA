@@ -1,0 +1,134 @@
+{
+  "name": "Umbra",
+  "tag": "Simbionte de ámbar (hoja de ejemplo)",
+  "license": "Original del proyecto",
+  "credit": "Generado para Vínculo Negro",
+  "image": "umbra.png",
+  "frame": [
+    220,
+    170
+  ],
+  "anchor": [
+    110,
+    162
+  ],
+  "scale": 1,
+  "faces": "right",
+  "stats": {
+    "hp": 1050,
+    "speed": 1,
+    "power": 1.05,
+    "special": "dash"
+  },
+  "specialName": "Embestida de ámbar",
+  "superName": "Marea dorada",
+  "colors": {
+    "glow": "#ffb12b",
+    "accent": "#ffb12b",
+    "body": "#2a1a12",
+    "light": "#7a4a22",
+    "dark": "#140b07",
+    "darker": "#080403"
+  },
+  "anims": {
+    "idle": {
+      "row": 0,
+      "frames": 4,
+      "fps": 7,
+      "loop": true
+    },
+    "walk": {
+      "row": 1,
+      "frames": 6,
+      "fps": 10,
+      "loop": true
+    },
+    "crouch": {
+      "row": 2,
+      "frames": 2,
+      "fps": 20
+    },
+    "cblock": {
+      "row": 3,
+      "frames": 1
+    },
+    "jump": {
+      "row": 4,
+      "frames": 3
+    },
+    "punch": {
+      "row": 5,
+      "frames": 4,
+      "hit": 2
+    },
+    "kick": {
+      "row": 6,
+      "frames": 4,
+      "hit": 2
+    },
+    "cpunch": {
+      "row": 7,
+      "frames": 3,
+      "hit": 1
+    },
+    "sweep": {
+      "row": 8,
+      "frames": 3,
+      "hit": 1
+    },
+    "jpunch": {
+      "row": 9,
+      "frames": 2,
+      "hit": 1
+    },
+    "jkick": {
+      "row": 10,
+      "frames": 2,
+      "hit": 1
+    },
+    "block": {
+      "row": 11,
+      "frames": 1
+    },
+    "hit": {
+      "row": 12,
+      "frames": 2,
+      "fps": 12
+    },
+    "knock": {
+      "row": 13,
+      "frames": 2,
+      "fps": 10
+    },
+    "down": {
+      "row": 14,
+      "frames": 1
+    },
+    "getup": {
+      "row": 15,
+      "frames": 2,
+      "fps": 8
+    },
+    "launch": {
+      "row": 16,
+      "frames": 4,
+      "hit": 2
+    },
+    "special": {
+      "row": 17,
+      "frames": 4,
+      "hit": 1
+    },
+    "super": {
+      "row": 18,
+      "frames": 4,
+      "hit": 1
+    },
+    "win": {
+      "row": 19,
+      "frames": 4,
+      "fps": 6,
+      "loop": true
+    }
+  }
+}
