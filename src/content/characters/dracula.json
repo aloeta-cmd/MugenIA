@@ -1,0 +1,69 @@
+{
+  "id": "dracula",
+  "order": 2,
+  "name": "DRÁCULA",
+  "tag": "El Conde de Transilvania",
+  "sp": "spit",
+  "pj": {
+    "k": "bats",
+    "vx": 6.5,
+    "dmg": 85,
+    "y": 130
+  },
+  "spN": "Enjambre Nocturno",
+  "suN": "Niebla de los Cárpatos",
+  "fx": "bats",
+  "intro": "fade",
+  "spd": 1,
+  "pow": 1,
+  "hp": 1000,
+  "bulk": 0.86,
+  "sz": 1.05,
+  "glow": "#d23a5a",
+  "vein": "#ff6a8a",
+  "look": {
+    "col": {
+      "skin": "#e6dccf",
+      "hair": "#e9e7e2",
+      "suit": "#17141d",
+      "coat": "#0f0d13",
+      "trim": "#3a3640",
+      "shoe": "#0a0a0e",
+      "gold": "#9a8a6a"
+    },
+    "torso": "suit",
+    "tstyle": "coat",
+    "trim": "trim",
+    "skirt": "coat",
+    "skirtLen": 1.5,
+    "flare": 16,
+    "thigh": "suit",
+    "shin": "suit",
+    "foot": "shoe",
+    "upper": "suit",
+    "fore": "suit",
+    "hand": "skin",
+    "claw": 1,
+    "hair": "white_back",
+    "beard": "mustache",
+    "sleeve": "suit",
+    "sleeve2": 10,
+    "ear": "point",
+    "lip": "#8a1a2a",
+    "eyeW": "#ffd0d0",
+    "eyeP": "#c0102a",
+    "cape": "coat",
+    "capeLow": 8
+  },
+  "quotes": [
+    "Escucha a los hijos de la noche. ¡Qué música hacen!",
+    "Bienvenido a mi casa. Entra libremente y por tu propia voluntad.",
+    "He vivido siglos. Tú no verás el alba."
+  ],
+  "story": {
+    "rv": "LA CRIATURA",
+    "in": "El Conde ha dormido demasiado en su castillo de los Cárpatos. Un torneo de almas legendarias es un banquete que no piensa perderse.",
+    "rl": "Tú elegiste la oscuridad. A mí me la impusieron. No seré el sirviente de nadie... y menos el tuyo.",
+    "end": "Con la fuerza de mil leyendas en las venas, Drácula vuelve a su castillo. Las ventanas se encienden una a una: el Conde ya no espera visitas, ahora las convoca."
+  }
+}

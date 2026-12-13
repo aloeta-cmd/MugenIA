@@ -1,0 +1,14 @@
+{
+  "id": "lab",
+  "order": 1,
+  "name": "LABORATORIO 9",
+  "music": "lab",
+  "module": "lab",
+  "home": ["LA CRIATURA"],
+  "dust": "#3d6b66",
+  "mote": {
+    "c": ["#5dff9a", "#2fae6a"],
+    "vy": -0.25,
+    "vx": 0.05
+  }
+}

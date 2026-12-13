@@ -1,0 +1,22 @@
+{
+  "menu.story": "HISTORIA  UNA LEYENDA",
+  "menu.arcade": "ARCADE  EQUIPOS 3 VS 3",
+  "menu.versus": "VERSUS  2 JUGADORES",
+  "menu.training": "ENTRENAMIENTO",
+  "menu.cpu": "< CPU: {level} >",
+  "a11y.menu.story": "Historia: una leyenda contra cinco rivales",
+  "a11y.menu.arcade": "Arcade por equipos de tres",
+  "a11y.menu.versus": "Versus para dos jugadores",
+  "a11y.menu.training": "Entrenamiento",
+  "a11y.menu.cpu": "Dificultad de la CPU",
+  "pause.continue": "Continuar",
+  "pause.moves": "Movimientos",
+  "pause.dummy": "Muñeco: {mode}",
+  "pause.rival": "Rival: {name}",
+  "pause.hitboxes": "Cajas de golpe: {on}",
+  "pause.meter": "Medidor lleno: {on}",
+  "pause.reset": "Reiniciar posición",
+  "pause.quit": "Salir al menú",
+  "common.yes": "SÍ",
+  "common.no": "NO"
+}

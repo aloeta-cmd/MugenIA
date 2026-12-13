@@ -1,0 +1,9 @@
+{
+  "_nota": "Presupuestos de rendimiento. Tamaños en kB comprimidos con gzip. La prueba e2e mide carga y FPS.",
+  "entryJsGzipKB": 75,
+  "stageChunkGzipKB": 4,
+  "cssGzipKB": 4,
+  "totalGzipKB": 110,
+  "loadMs": 5000,
+  "minFps": 30
+}

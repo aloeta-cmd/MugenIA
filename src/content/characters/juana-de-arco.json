@@ -1,0 +1,60 @@
+{
+  "id": "juana-de-arco",
+  "order": 8,
+  "name": "JUANA DE ARCO",
+  "short": "JUANA",
+  "tag": "La Doncella de Orleans",
+  "sp": "dash",
+  "spN": "Carga de Orleans",
+  "suN": "Estandarte de la Doncella",
+  "fx": "holy",
+  "intro": "pose",
+  "spd": 1.05,
+  "pow": 1,
+  "hp": 1000,
+  "bulk": 0.92,
+  "sz": 0.96,
+  "glow": "#ffe08a",
+  "vein": "#ffffff",
+  "look": {
+    "col": {
+      "skin": "#e8c0a0",
+      "hair": "#5a3a22",
+      "steel": "#b8c0cc",
+      "tabard": "#2a4a9a",
+      "gold": "#e8c050",
+      "flag": "#f4f0e6",
+      "wood": "#7a5a3a",
+      "leather": "#5a3a22"
+    },
+    "torso": "tabard",
+    "tstyle": "tabard",
+    "belt": "leather",
+    "beltW": 5,
+    "buckle": 1,
+    "skirt": "tabard",
+    "skirtLen": 0.72,
+    "flare": 10,
+    "lily": 1,
+    "thigh": "steel",
+    "shin": "steel",
+    "foot": "steel",
+    "upper": "steel",
+    "fore": "steel",
+    "hand": "steel",
+    "hair": "bob",
+    "lip": "#8a4a40",
+    "wf": "banner"
+  },
+  "quotes": [
+    "No tengo miedo: nací para esto.",
+    "Actúa, y el cielo actuará contigo.",
+    "Por Orleans. Por los que no pueden luchar."
+  ],
+  "story": {
+    "rv": "GILGAMESH",
+    "in": "Las voces que escucha desde niña le hablan ahora de un torneo entre leyendas. Juana toma su estandarte: si gana, ningún pueblo volverá a quedar sin defensa.",
+    "rl": "Una muchacha con una bandera. Yo derribé al Toro del Cielo; tú no eres más que tela al viento.",
+    "end": "Juana planta su estandarte en el centro del torneo y, una a una, las leyendas inclinan la cabeza. Las voces tenían razón. Esta vez, la historia termina distinta."
+  }
+}

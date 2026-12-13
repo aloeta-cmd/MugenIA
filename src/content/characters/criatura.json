@@ -1,0 +1,58 @@
+{
+  "id": "criatura",
+  "order": 3,
+  "name": "LA CRIATURA",
+  "short": "CRIATURA",
+  "tag": "El moderno Prometeo",
+  "sp": "grab",
+  "spN": "Abrazo del Desdichado",
+  "suN": "Chispa Galvánica",
+  "fx": "volt",
+  "intro": "volt",
+  "spd": 0.82,
+  "pow": 1.3,
+  "hp": 1200,
+  "bulk": 1.22,
+  "sz": 1.12,
+  "glow": "#7fe8ff",
+  "vein": "#bff4ff",
+  "look": {
+    "col": {
+      "skin": "#c8b35e",
+      "hair": "#0d0d12",
+      "rags": "#4a3b2a",
+      "shirt": "#6b6152",
+      "pants": "#38332c",
+      "wrap": "#5a4a38",
+      "patch": "#6a5034"
+    },
+    "torso": "rags",
+    "tstyle": "rags",
+    "skirt": "rags",
+    "skirtLen": 1.15,
+    "rag": 1,
+    "flare": 14,
+    "thigh": "pants",
+    "shin": "pants",
+    "foot": "wrap",
+    "bigFoot": 1,
+    "upper": "rags",
+    "fore": "skin",
+    "hand": "skin",
+    "hair": "long_black",
+    "lip": "#141018",
+    "eyeW": "#e9e2b0",
+    "eyeP": "#3a3a20"
+  },
+  "quotes": [
+    "Soy malvado porque soy desdichado.",
+    "Yo también busqué un amigo. Me diste golpes.",
+    "Cuidado: no conozco el miedo, y por eso soy poderoso."
+  ],
+  "story": {
+    "rv": "DRÁCULA",
+    "in": "Abandonado por su creador, el ser hecho de retazos solo quiere que el mundo deje de huir de él. Quizá entre leyendas encuentre a alguien que lo mire sin miedo.",
+    "rl": "Qué criatura tan triste. Únete a mí y nadie volverá a rechazarte... porque no quedará nadie.",
+    "end": "Al terminar el torneo, los demás guerreros le tienden la mano. Por primera vez no es un monstruo, sino un rival respetado. Y alguien, al fin, escucha su historia."
+  }
+}

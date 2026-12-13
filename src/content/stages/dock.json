@@ -1,0 +1,14 @@
+{
+  "id": "dock",
+  "order": 2,
+  "name": "MUELLE OCASO",
+  "music": "dock",
+  "module": "dock",
+  "home": ["ROBIN HOOD"],
+  "dust": "#8a5a3a",
+  "mote": {
+    "c": ["#ffd27a", "#ff9a5a"],
+    "vy": -0.12,
+    "vx": -0.3
+  }
+}

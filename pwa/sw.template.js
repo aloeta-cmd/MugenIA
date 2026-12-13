@@ -1,8 +1,9 @@
 /* Service worker de Choque de Leyendas: juego completo sin conexión.
-   El despliegue reemplaza __APP_VERSION__, así cada versión usa su propia caché. */
+   Al compilar (vite.config.js) se insertan la versión y la lista de archivos; cada versión usa su propia caché. */
 const V='__APP_VERSION__';
 const CACHE='cdl-'+V, FONTS='cdl-fuentes';
-const SHELL=['./','./index.html','./manifest.webmanifest','./icons/icon-192.png','./icons/icon-512.png','./icons/maskable-512.png','./sprites/packs.js'];
+/* la lista la genera el plugin de Vite con todos los archivos compilados */
+const SHELL=__SHELL__;
 
 self.addEventListener('install',e=>{
   e.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting()));

@@ -1,0 +1,66 @@
+{
+  "id": "gilgamesh",
+  "order": 9,
+  "name": "GILGAMESH",
+  "tag": "Rey de Uruk",
+  "sp": "spit",
+  "pj": {
+    "k": "axe",
+    "vx": 8.5,
+    "dmg": 95,
+    "y": 128
+  },
+  "spN": "Hacha de Uruk",
+  "suN": "El Diluvio",
+  "fx": "flood",
+  "intro": "pose",
+  "spd": 0.95,
+  "pow": 1.2,
+  "hp": 1100,
+  "bulk": 1.15,
+  "sz": 1.04,
+  "glow": "#4fc3d8",
+  "vein": "#d0f4ff",
+  "look": {
+    "col": {
+      "skin": "#b07850",
+      "hair": "#141020",
+      "gold": "#e0b040",
+      "wool": "#e6dcc4",
+      "bronze": "#c08040",
+      "wood": "#6a4a2a",
+      "lapis": "#2a4fa8",
+      "sandal": "#5a3418"
+    },
+    "torso": "skin",
+    "tstyle": "sash",
+    "sash": "wool",
+    "belt": "gold",
+    "beltW": 6,
+    "skirt": "wool",
+    "skirtLen": 0.9,
+    "tufts": 1,
+    "flare": 12,
+    "thigh": "skin",
+    "shin": "skin",
+    "foot": "sandal",
+    "upper": "skin",
+    "fore": "skin",
+    "hand": "skin",
+    "band": "gold",
+    "hair": "uruk",
+    "beard": "assyrian",
+    "wf": "axe"
+  },
+  "quotes": [
+    "Busqué la vida eterna. Encontré rivales dignos.",
+    "Las murallas de Uruk tocan el cielo. Yo las levanté.",
+    "Enkidu luchaba mejor que tú, y aun así fuimos hermanos."
+  ],
+  "story": {
+    "rv": "ANUBIS",
+    "in": "Tras perder a su amigo Enkidu, el rey de Uruk recorrió el mundo buscando la vida eterna. Ahora oye que el campeón del torneo jamás será olvidado.",
+    "rl": "Buscas no morir, rey. Pero todos los corazones llegan a mi balanza. También el tuyo.",
+    "end": "No consigue la vida eterna, sino algo parecido: su nombre grabado en tablillas de arcilla que durarán miles de años. Vuelve a Uruk y, por primera vez, sonríe mirando sus murallas."
+  }
+}

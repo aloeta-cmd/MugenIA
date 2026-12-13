@@ -1,0 +1,10 @@
+{
+  "id": "roof",
+  "order": 0,
+  "name": "AZOTEA ONIX",
+  "music": "roof",
+  "module": "roof",
+  "home": [],
+  "dust": "#6a5a80",
+  "rain": true
+}

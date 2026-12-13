@@ -33,36 +33,32 @@ jobs:
           echo "fecha=$FECHA" >> "$GITHUB_OUTPUT"
           echo "label=$VERSION · $COMMIT · $FECHA" >> "$GITHUB_OUTPUT"
 
-      - name: Preparar sitio
-        env:
-          LABEL: ${{ steps.ver.outputs.label }}
-          VERSION: ${{ steps.ver.outputs.version }}
-          COMMIT: ${{ steps.ver.outputs.commit }}
-          FECHA: ${{ steps.ver.outputs.fecha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Instalar dependencias
+        run: npm ci
+
+      - name: Lint y pruebas unitarias
         run: |
-          mkdir -p _site
-          cp index.html manifest.webmanifest sw.js _site/
-          cp -r icons _site/
-          [ -d sprites ] && cp -r sprites _site/
-          python3 - <<'PY'
-          import json, os
-          p = "_site/index.html"
-          s = open(p, encoding="utf-8").read()
-          assert "__APP_VERSION__" in s, "falta el marcador __APP_VERSION__"
-          s = s.replace("__APP_VERSION__", os.environ["LABEL"])
-          open(p, "w", encoding="utf-8").write(s)
-          w = "_site/sw.js"
-          t = open(w, encoding="utf-8").read()
-          assert "__APP_VERSION__" in t, "falta el marcador en sw.js"
-          open(w, "w", encoding="utf-8").write(t.replace("__APP_VERSION__", os.environ["LABEL"]))
-          json.dump({"version": os.environ["VERSION"], "commit": os.environ["COMMIT"], "fecha": os.environ["FECHA"]},
-                    open("_site/version.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
-          PY
-          cat _site/version.json
+          npm run lint
+          npm test
+
+      - name: Compilar con Vite
+        env:
+          APP_VERSION: ${{ steps.ver.outputs.label }}
+          BASE: /MugenIA/
+        run: |
+          npm run build
+          npm run budget
+          test -f dist/sw.js && test -f dist/version.json
+          cat dist/version.json
 
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: _site
+          path: dist
 
   deploy:
     needs: build

@@ -1,0 +1,32 @@
+{
+  "name": "choque-de-leyendas",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Juego de lucha 2D por equipos con leyendas de dominio público.",
+  "scripts": {
+    "dev": "vite --port 5391 --strictPort",
+    "build": "vite build",
+    "preview": "vite preview --port 5391 --strictPort",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "e2e": "playwright test",
+    "lint": "eslint . && prettier --check \"src/**/*.{js,json}\" \"tests/**/*.js\" \"scripts/**/*.mjs\"",
+    "format": "prettier --write \"src/**/*.{js,json}\" \"tests/**/*.js\" \"scripts/**/*.mjs\"",
+    "budget": "node scripts/budget.mjs",
+    "validate": "vitest run tests/unit/content.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "@playwright/test": "^1.66.0",
+    "acorn": "^8.19.2",
+    "eslint": "^9.39.5",
+    "globals": "^15.15.0",
+    "prettier": "^3.10.2",
+    "vite": "^6.4.6",
+    "vitest": "^3.2.7"
+  }
+}

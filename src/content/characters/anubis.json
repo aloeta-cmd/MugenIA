@@ -1,0 +1,58 @@
+{
+  "id": "anubis",
+  "order": 6,
+  "name": "ANUBIS",
+  "tag": "Guardián de los muertos",
+  "sp": "spike",
+  "pj": {
+    "k": "sand"
+  },
+  "spN": "Arenas del Duat",
+  "suN": "Balanza de las Almas",
+  "fx": "sand",
+  "intro": "fade",
+  "spd": 1,
+  "pow": 1.05,
+  "hp": 1050,
+  "bulk": 1,
+  "sz": 1.06,
+  "glow": "#ffd75a",
+  "vein": "#4fd2ff",
+  "look": {
+    "col": {
+      "skin": "#5c3524",
+      "jackal": "#18161c",
+      "gold": "#f2c14e",
+      "lapis": "#2a4fa8",
+      "kilt": "#efe8d8"
+    },
+    "torso": "skin",
+    "tstyle": "collar",
+    "belt": "gold",
+    "beltW": 5,
+    "skirt": "kilt",
+    "skirtLen": 0.78,
+    "pleats": 1,
+    "flare": 12,
+    "thigh": "skin",
+    "shin": "skin",
+    "foot": "gold",
+    "upper": "skin",
+    "fore": "skin",
+    "hand": "skin",
+    "band": "gold",
+    "hair": "jackal",
+    "wf": "scepter"
+  },
+  "quotes": [
+    "Tu corazón pesa más que la pluma.",
+    "El Duat te espera. Yo guardo la puerta.",
+    "Ninguna momia escapa de mi balanza."
+  ],
+  "story": {
+    "rv": "DRÁCULA",
+    "in": "Demasiadas leyendas se niegan a morir. El guardián de los muertos viene a pesar sus corazones contra la pluma de la verdad.",
+    "rl": "¿Pesar mi corazón? Hace siglos que no late, chacal.",
+    "end": "Uno a uno, los corazones de los luchadores encuentran su peso en la balanza. Anubis cierra las puertas del más allá: el orden de los muertos vuelve a estar en paz."
+  }
+}

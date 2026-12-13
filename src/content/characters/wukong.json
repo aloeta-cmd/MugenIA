@@ -1,0 +1,60 @@
+{
+  "id": "wukong",
+  "order": 0,
+  "name": "WUKONG",
+  "tag": "El Rey Mono",
+  "sp": "lash",
+  "spN": "Bastón Ruyi",
+  "suN": "Bastón de los Mil Li",
+  "fx": "staff",
+  "intro": "drop",
+  "spd": 1.2,
+  "pow": 0.95,
+  "hp": 950,
+  "bulk": 0.9,
+  "sz": 0.95,
+  "glow": "#ffcf3a",
+  "vein": "#ff6a2a",
+  "look": {
+    "col": {
+      "skin": "#e3a86e",
+      "fur": "#9a6430",
+      "face": "#f2c896",
+      "gold": "#ffcf3a",
+      "coat": "#b8322a",
+      "tiger": "#e8861a",
+      "leg": "#3a3046",
+      "boot": "#1d1a22",
+      "iron": "#34303c"
+    },
+    "torso": "coat",
+    "tstyle": "jacket",
+    "trim": "gold",
+    "belt": "gold",
+    "beltW": 6,
+    "skirt": "tiger",
+    "skirtLen": 0.62,
+    "stripes": 1,
+    "flare": 12,
+    "thigh": "leg",
+    "shin": "leg",
+    "foot": "boot",
+    "upper": "coat",
+    "fore": "fur",
+    "hand": "fur",
+    "hair": "monkey",
+    "wf": "staff",
+    "tail": "fur"
+  },
+  "quotes": [
+    "¡Ni el Cielo entero pudo encerrarme!",
+    "Setenta y dos transformaciones… y no necesité ninguna.",
+    "Vuelve cuando hayas entrenado quinientos años."
+  ],
+  "story": {
+    "rv": "THOR",
+    "in": "Expulsado del Cielo por su insolencia, el Rey Mono oye hablar de un torneo donde chocan leyendas de todas las eras. Si vence, ningún dios volverá a llamarle bestia.",
+    "rl": "Un mono que desafía a los dioses... En mi tierra también tenemos bromistas, y acaban encadenados bajo una montaña.",
+    "end": "Wukong planta su báculo en la cima del torneo y lo hace crecer hasta rozar las nubes. Desde allí arriba, por fin, el cielo entero tiene que mirarlo a los ojos."
+  }
+}

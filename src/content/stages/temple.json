@@ -1,0 +1,14 @@
+{
+  "id": "temple",
+  "order": 3,
+  "name": "TEMPLO DE LA MONTAÑA",
+  "music": "temple",
+  "module": "temple",
+  "home": ["WUKONG", "MUSASHI"],
+  "dust": "#9a8a74",
+  "mote": {
+    "c": ["#f4a8c0", "#ffd0de"],
+    "vy": 0.32,
+    "vx": 0.35
+  }
+}

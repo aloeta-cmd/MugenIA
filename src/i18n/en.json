@@ -1,0 +1,22 @@
+{
+  "menu.story": "STORY  ONE LEGEND",
+  "menu.arcade": "ARCADE  3 VS 3 TEAMS",
+  "menu.versus": "VERSUS  2 PLAYERS",
+  "menu.training": "TRAINING",
+  "menu.cpu": "< CPU: {level} >",
+  "a11y.menu.story": "Story: one legend against five rivals",
+  "a11y.menu.arcade": "Arcade with teams of three",
+  "a11y.menu.versus": "Versus for two players",
+  "a11y.menu.training": "Training",
+  "a11y.menu.cpu": "CPU difficulty",
+  "pause.continue": "Continue",
+  "pause.moves": "Move list",
+  "pause.dummy": "Dummy: {mode}",
+  "pause.rival": "Rival: {name}",
+  "pause.hitboxes": "Hitboxes: {on}",
+  "pause.meter": "Full meter: {on}",
+  "pause.reset": "Reset position",
+  "pause.quit": "Quit to menu",
+  "common.yes": "ON",
+  "common.no": "OFF"
+}

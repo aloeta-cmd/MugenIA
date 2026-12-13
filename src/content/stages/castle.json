@@ -1,0 +1,14 @@
+{
+  "id": "castle",
+  "order": 4,
+  "name": "CASTILLO DE LOS CÁRPATOS",
+  "music": "castle",
+  "module": "castle",
+  "home": ["DRÁCULA", "EL JINETE"],
+  "dust": "#4a3e58",
+  "mote": {
+    "c": ["#8a7aa0", "#5a4a6a"],
+    "vy": -0.05,
+    "vx": 0.25
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "robin-hood",
+  "order": 5,
+  "name": "ROBIN HOOD",
+  "short": "ROBIN",
+  "idleMod": {
+    "fa1": 18,
+    "fa2": 30
+  },
+  "tag": "El proscrito de Sherwood",
+  "sp": "spit",
+  "pj": {
+    "k": "arrow",
+    "vx": 13,
+    "dmg": 70,
+    "y": 122
+  },
+  "spN": "Flecha de Sherwood",
+  "suN": "Lluvia de Nottingham",
+  "fx": "arrows",
+  "intro": "pose",
+  "spd": 1.15,
+  "pow": 0.9,
+  "hp": 920,
+  "bulk": 0.92,
+  "sz": 1,
+  "glow": "#9dff5e",
+  "vein": "#d8ff9a",
+  "look": {
+    "col": {
+      "skin": "#e0b088",
+      "hair": "#6a4224",
+      "green": "#2f6b2f",
+      "brown": "#5a3a22",
+      "boot": "#3a2414",
+      "leather": "#7a4e2a",
+      "wood": "#9a6a3a"
+    },
+    "torso": "green",
+    "tstyle": "tunic",
+    "belt": "leather",
+    "beltW": 5,
+    "buckle": 1,
+    "skirt": "green",
+    "skirtLen": 0.5,
+    "flare": 10,
+    "thigh": "brown",
+    "shin": "brown",
+    "foot": "boot",
+    "upper": "green",
+    "fore": "leather",
+    "hand": "leather",
+    "hair": "hood",
+    "beard": "goatee",
+    "wf": "bow",
+    "quiver": 1
+  },
+  "quotes": [
+    "Lo que se roba al rico vuelve al pueblo.",
+    "Una flecha, un blanco. Nunca fallo dos veces.",
+    "Sherwood es mío. Vuelve a Nottingham."
+  ],
+  "story": {
+    "rv": "EL JINETE",
+    "in": "El sheriff ha puesto precio a su cabeza y los pobres de Nottingham pasan hambre. El premio del torneo podría alimentar a todo el condado.",
+    "rl": "(El jinete no habla. Solo se oye un galope, y una risa que sale de la calabaza en llamas.)",
+    "end": "Robin reparte el tesoro bajo el gran roble de Sherwood. Esa noche hay pan en cada mesa de Nottingham, y una flecha clavada en la puerta del sheriff."
+  }
+}

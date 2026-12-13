@@ -1,0 +1,68 @@
+{
+  "id": "thor",
+  "order": 7,
+  "name": "THOR",
+  "tag": "Hijo de Odín",
+  "sp": "spit",
+  "pj": {
+    "k": "bolt",
+    "vx": 9.5,
+    "dmg": 95,
+    "y": 124
+  },
+  "spN": "Rayo de Mjölnir",
+  "suN": "Ira del Trueno",
+  "fx": "storm",
+  "intro": "bolt",
+  "spd": 0.95,
+  "pow": 1.2,
+  "hp": 1100,
+  "bulk": 1.12,
+  "sz": 1.04,
+  "glow": "#7fd4ff",
+  "vein": "#e0f6ff",
+  "look": {
+    "col": {
+      "skin": "#e8b48c",
+      "hair": "#c0461e",
+      "tunic": "#3b4f6b",
+      "mail": "#8a929c",
+      "belt": "#d8a83a",
+      "pants": "#4a3a2a",
+      "fur": "#8a7a62",
+      "iron": "#5c6470",
+      "hammer": "#7d848e",
+      "wood": "#6a4a2a"
+    },
+    "torso": "tunic",
+    "tstyle": "mail",
+    "belt": "belt",
+    "beltW": 9,
+    "buckle": 1,
+    "skirt": "tunic",
+    "skirtLen": 0.55,
+    "flare": 10,
+    "thigh": "pants",
+    "shin": "pants",
+    "foot": "fur",
+    "bigFoot": 1,
+    "upper": "skin",
+    "fore": "iron",
+    "hand": "iron",
+    "band": "belt",
+    "hair": "red_wild",
+    "beard": "full",
+    "wf": "hammer"
+  },
+  "quotes": [
+    "¡Ni los gigantes de hielo aguantan tanto!",
+    "Mi martillo siempre vuelve. Tú, no.",
+    "Cuando truena, es que estoy ganando."
+  ],
+  "story": {
+    "rv": "HÉRCULES",
+    "in": "Los gigantes de hielo se agitan y Thor busca rivales dignos para templar su martillo antes del fin de los tiempos.",
+    "rl": "¿Un dios del trueno? Yo estrangulé al león de Nemea. Tu martillo no me asusta.",
+    "end": "Thor alza el martillo y el cielo responde con un trueno que se oye en los nueve mundos. Los gigantes de hielo, al escucharlo, deciden esperar otro milenio."
+  }
+}

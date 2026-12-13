@@ -1,0 +1,64 @@
+{
+  "id": "hercules",
+  "order": 4,
+  "name": "HÉRCULES",
+  "tag": "Hijo de Zeus",
+  "sp": "spike",
+  "pj": {
+    "k": "rocks"
+  },
+  "spN": "Golpe Telúrico",
+  "suN": "Los Doce Trabajos",
+  "fx": "quake",
+  "intro": "pose",
+  "spd": 0.9,
+  "pow": 1.25,
+  "hp": 1150,
+  "bulk": 1.18,
+  "sz": 1.05,
+  "glow": "#ffb347",
+  "vein": "#ffe0a0",
+  "look": {
+    "col": {
+      "skin": "#c68642",
+      "hair": "#3a2414",
+      "pelt": "#c9a050",
+      "mane": "#7a4f1e",
+      "leather": "#6a3f22",
+      "sandal": "#5a3418",
+      "wood": "#8a5a2e"
+    },
+    "torso": "skin",
+    "tstyle": "pelt",
+    "pelt": "pelt",
+    "belt": "leather",
+    "beltW": 6,
+    "skirt": "leather",
+    "skirtLen": 0.6,
+    "strips": 1,
+    "flare": 10,
+    "thigh": "skin",
+    "shin": "skin",
+    "foot": "sandal",
+    "upper": "skin",
+    "fore": "skin",
+    "hand": "skin",
+    "hair": "lion",
+    "beard": "curly",
+    "band": "leather",
+    "wf": "club",
+    "cape": "pelt",
+    "capeLow": 30
+  },
+  "quotes": [
+    "Ni la Hidra tenía tantas cabezas como excusas tienes tú.",
+    "Doce trabajos. Tú fuiste el decimotercero… y el más fácil.",
+    "¡Por el Olimpo! Levántate y vuelve a intentarlo."
+  ],
+  "story": {
+    "rv": "THOR",
+    "in": "Doce trabajos no bastaron para calmar a Hera. Ahora le exige un decimotercero: vencer a las leyendas de todos los pueblos.",
+    "rl": "¿El hijo de Zeus? Mi padre también lanza rayos. Veamos cuál de los dos aprendió mejor.",
+    "end": "Hércules deja la clava a los pies del Olimpo. Los dioses callan; hasta Hera aparta la mirada. El decimotercer trabajo queda grabado en las estrellas."
+  }
+}

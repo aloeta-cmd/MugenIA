@@ -1,0 +1,14 @@
+{
+  "id": "desert",
+  "order": 6,
+  "name": "DESIERTO DE GIZA",
+  "music": "desert",
+  "module": "desert",
+  "home": ["ANUBIS", "GILGAMESH"],
+  "dust": "#d8b078",
+  "mote": {
+    "c": ["#f0d4a0", "#d8b078"],
+    "vy": 0.04,
+    "vx": -1.1
+  }
+}

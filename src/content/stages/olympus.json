@@ -1,0 +1,14 @@
+{
+  "id": "olympus",
+  "order": 5,
+  "name": "OLIMPO",
+  "music": "olympus",
+  "module": "olympus",
+  "home": ["HÉRCULES", "THOR"],
+  "dust": "#d8d0e6",
+  "mote": {
+    "c": ["#ffe8a0", "#ffffff"],
+    "vy": -0.18,
+    "vx": 0.05
+  }
+}
